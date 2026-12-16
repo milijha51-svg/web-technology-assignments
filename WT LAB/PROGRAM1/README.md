@@ -6,8 +6,8 @@
 
 <body>
 
-    <p>NAME : Keshava G</p>
-    <p>USN : 1BI24CS101</p>
+    <p>NAME : MILI JHA</p>
+    <p>USN : 1BI24CS123</p>
 
     <marquee>Basic HTML Tags</marquee>
 
